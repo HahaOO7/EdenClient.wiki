@@ -3,7 +3,7 @@ This page gives an overview over all features that the EdenClient provides. Each
 
 ### Chat-Features
 #### Antispam
-Antispam enabled smart compression of the ingame chat to allow for a smoother chat-experience when certain messages are being sent over and over. Mod page: AntiSpam
+Antispam allows for smart compression of the ingame chat to allow for a smoother chat-experience when certain messages are being sent over and over again. Mod page: [AntiSpam](https://github.com/HahaOO7/EdenClient/wiki/AntiSpam)
 
 .
 
