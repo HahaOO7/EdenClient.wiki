@@ -2,7 +2,7 @@
 This page gives an overview over all features that the EdenClient provides. Each feature has it's own page on which all commands are explained.
 
 ### Chat-Features
-.
+#### test
 
 .
 
