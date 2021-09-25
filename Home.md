@@ -1,5 +1,6 @@
 ### EdenClient Wiki
 Welcome to the EdenClient wiki! Here you can find the most important information about this mod.
+The EdenClient provides a plethora of features, most of which are focused on enhancing your ingame-chat-experience aswell as automating tedious tasks.
 
 ### Support
 The source code is free, so you can help improve the mod and fix any errors.
