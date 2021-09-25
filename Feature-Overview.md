@@ -12,14 +12,6 @@ Antispam allows for smart compression of the ingame chat to allow for a smoother
 AutoGreet provides the option to automatically greet all players joining the server. It is possible to set specific messages for each player, for players who have previously joined the server in this session and for players that have never joined the server before (and therefore deserve a special welcome).
 <br/><br/>
 
-#### [ChestShopHelper](https://github.com/HahaOO7/EdenClient/wiki/Mod:-ChestShopHelper)
-ChestShopHelper helps you keep track of all the different ChestShops on your server by storing and managing all ChestShops you have previously loaded on your server. You can search for specific items (where they are the cheapest to buy and the most expensive to sell), find all exploitable shops (where you can sell an item for more than it costs somewhere else) and much more. 
-<br/><br/>
-
-#### [DataFetcher](https://github.com/HahaOO7/EdenClient/wiki/Mod:-DataFetcher)
-DataFetcher provides the possibility to fetch specific data from the server. This includes all playerwarps and abbreviated ChestShop-itemnames. For some other Mods (such as the ChestShopHelper) the data from the DataFetcher is required.
-<br/><br/>
-
 #### [MessageIgnorer](https://github.com/HahaOO7/EdenClient/wiki/Mod:-MessageIgnorer)
 MessageIgnorer provides the option to not display messages that match a specific RegEX. This enables the option to remove unwanted spam-messages that can't be disabled.
 <br/><br/>
@@ -30,10 +22,6 @@ Rainbowifier provides a way to send rainbow-colored messages into the global cha
 
 #### [WordHighlighter](https://github.com/HahaOO7/EdenClient/wiki/Mod:-WordHighlighter)
 WordHighlighter allows you to specifically highlight certain words when they are used in a chat message. E.g.: If you choose your ingamename and a specific style with which to display all highlighted words, every instance in which your name is written in the chat will be highlighted according to the set style (even in your own messages).
-<br/><br/>
-
-#### [WorldeditReplaceHelper](https://github.com/HahaOO7/EdenClient/wiki/Mod:-WorldeditReplaceHelper)
-WorldeditReplaceHelper helps you replace blocks with Worldedit. When using this helper all the different variations of each block are taken into consideration - when replacing stairs their shape, direction, half, etc. won't change. To counter mistakes you can only replace blocks that are of the same type with this helper.
 <br/><br/>
 
 ### Active Gameplay-Features
@@ -81,3 +69,32 @@ SignCopy lets you copy signs and place them again without opening the dialogue/h
 
 ### Other Features
 Other Features are features that the EdenClient provides, which neither actively affect your gameplay most of the time nor are solely chat-focused.
+
+
+#### [AntiAfk](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AntiAfk)
+-
+<br/><br/>
+
+#### [ChestShopHelper](https://github.com/HahaOO7/EdenClient/wiki/Mod:-ChestShopHelper)
+ChestShopHelper helps you keep track of all the different ChestShops on your server by storing and managing all ChestShops you have previously loaded on your server. You can search for specific items (where they are the cheapest to buy and the most expensive to sell), find all exploitable shops (where you can sell an item for more than it costs somewhere else) and much more. 
+<br/><br/>
+
+#### [DataFetcher](https://github.com/HahaOO7/EdenClient/wiki/Mod:-DataFetcher)
+DataFetcher provides the possibility to fetch specific data from the server. This includes all playerwarps and abbreviated ChestShop-itemnames. For some other Mods (such as the ChestShopHelper) the data from the DataFetcher is required.
+<br/><br/>
+
+#### [EdenHelp](https://github.com/HahaOO7/EdenClient/wiki/Mod:-EdenHelp)
+-
+<br/><br/>
+
+#### [NbtFetcher](https://github.com/HahaOO7/EdenClient/wiki/Mod:-NbtFetcher)
+-
+<br/><br/>
+
+#### [SellStatsTracker](https://github.com/HahaOO7/EdenClient/wiki/Mod:-SellStatsTracker)
+-
+<br/><br/>
+
+#### [WorldeditReplaceHelper](https://github.com/HahaOO7/EdenClient/wiki/Mod:-WorldeditReplaceHelper)
+WorldeditReplaceHelper helps you replace blocks with Worldedit. When using this helper all the different variations of each block are taken into consideration - when replacing stairs their shape, direction, half, etc. won't change. To counter mistakes you can only replace blocks that are of the same type with this helper.
+<br/><br/>
