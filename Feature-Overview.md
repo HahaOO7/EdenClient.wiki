@@ -1,6 +1,5 @@
 # Features
 This page gives an overview over all features that the EdenClient provides. Each feature has it's own page on which all commands are explained. Many features only work on specific servers as they depend on RegEXes that vary from server to server. 
-<br/><br/>
 
 ## Chat-Features
 Chat-Features are features that the EdenClient provides, which mostly (or only) affect the chat.
