@@ -38,3 +38,46 @@ WorldeditReplaceHelper helps you replace blocks with Worldedit. When using this 
 
 ### Active Gameplay-Features
 Active Gameplay-Features are features that the EdenClient provides, which actively affect your gameplay-experience.
+
+#### [AntiStrip](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AntiStrip)
+AntiStrip disables stripping wooden logs with any axe. Watch out - using a wooden axe to select a log-block with rightclick doesn't work when this feature is activated.
+<br/><br/>
+
+#### [AutoSell](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AutoSell)
+AutoSell allows for automatic selling of items to any kind of command-accessible public server shop. It will automatically execute the sell-command when your inventory is full.
+<br/><br/>
+
+#### [AutoShear](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AutoShear)
+AutoShear automatically shears all sheep in your normal reach radius. 
+<br/><br/>
+
+#### [BarrierDisplay](https://github.com/HahaOO7/EdenClient/wiki/Mod:-BarrierDisplay)
+BarrierDisplay displays barriers close to you like in creative mode when holding a barrier block.
+<br/><br/>
+
+#### [EntityEsp](https://github.com/HahaOO7/EdenClient/wiki/Mod:-EntityEsp)
+EntityEsp allows for all entities of any specific type(s) to be surrounded by x-ray bounding boxes. You may also choose to enable tracers and to switch between solid/transparent rendering.
+<br/><br/>
+
+#### [TileEntityEsp](https://github.com/HahaOO7/EdenClient/wiki/Mod:-TileEntityEsp)
+TileEntityEsp allows for all tileentities of any specific type(s) to be surrounded by x-ray bounding boxes. You may also choose to enable tracers and to switch between solid/transparent rendering.
+<br/><br/>
+
+#### [ItemEsp](https://github.com/HahaOO7/EdenClient/wiki/Mod:-ItemEsp)
+ItemEsp allows for all items lying on the ground to be surrounded by x-ray bounding boxes. You may also choose to enable tracers and to switch between solid/transparent rendering.
+<br/><br/>
+
+#### [LifeSaver](https://github.com/HahaOO7/EdenClient/wiki/Mod:-LifeSaver)
+LifeSaver is intended to save your life if you reach below a certain amount of health or below a certain y coordinate. When at least one of these conditions is met the LifeSaver automatically executes a command.
+<br/><br/>
+
+#### [Nuker](https://github.com/HahaOO7/EdenClient/wiki/Mod:-Nuker)
+Nuker destroys all blocks in reach (above your feet) in minimal time.
+<br/><br/>
+
+#### [SignCopy](https://github.com/HahaOO7/EdenClient/wiki/Mod:-SignCopy)
+SignCopy lets you copy signs and place them again without opening the dialogue/having to type each line again. This is especially useful when building pipe-storage-systems with craftbook.
+<br/><br/>
+
+### Other Features
+Other Features are features that the EdenClient provides, which neither actively affect your gameplay most of the time nor are solely chat-focused.
