@@ -72,9 +72,8 @@ SignCopy lets you copy signs and place them again without opening the dialogue/h
 ### Other Features
 Other Features are features that the EdenClient provides, which neither actively affect your gameplay most of the time nor are solely chat-focused.
 
-
 #### [AntiAfk](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AntiAfk)
--
+AntiAfk stops you from getting kicked for being afk by slightly moving around every few minutes. 
 <br/><br/>
 
 #### [ChestShopHelper](https://github.com/HahaOO7/EdenClient/wiki/Mod:-ChestShopHelper)
@@ -86,15 +85,15 @@ DataFetcher provides the possibility to fetch specific data from the server. Thi
 <br/><br/>
 
 #### [EdenHelp](https://github.com/HahaOO7/EdenClient/wiki/Mod:-EdenHelp)
--
+EdenHelp provides information what each mod does ingame.
 <br/><br/>
 
 #### [NbtFetcher](https://github.com/HahaOO7/EdenClient/wiki/Mod:-NbtFetcher)
--
+NbtFetcher fetches NbtData of any kind of item and displays it in chat.
 <br/><br/>
 
 #### [SellStatsTracker](https://github.com/HahaOO7/EdenClient/wiki/Mod:-SellStatsTracker)
--
+SellStatsTracker enhances the AutoSell experience by logging all data from automatically sold items aswell as enhancing the chat-experience by removing unnecessary spam from the shop items are being sold to.
 <br/><br/>
 
 #### [WorldeditReplaceHelper](https://github.com/HahaOO7/EdenClient/wiki/Mod:-WorldeditReplaceHelper)
