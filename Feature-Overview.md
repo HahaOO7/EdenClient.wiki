@@ -35,3 +35,6 @@ WordHighlighter allows you to specifically highlight certain words when they are
 #### [WorldeditReplaceHelper](https://github.com/HahaOO7/EdenClient/wiki/Mod:-WorldeditReplaceHelper)
 WorldeditReplaceHelper helps you replace blocks with Worldedit. When using this helper all the different variations of each block are taken into consideration - when replacing stairs their shape, direction, half, etc. won't change. To counter mistakes you can only replace blocks that are of the same type with this helper.
 <br/><br/>
+
+### Active Gameplay-Features
+Active Gameplay-Features are features that the EdenClient provides, which actively affect your gameplay-experience.
