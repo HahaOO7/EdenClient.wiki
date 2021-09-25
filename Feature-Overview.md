@@ -1,8 +1,8 @@
-## Features
+# Features
 This page gives an overview over all features that the EdenClient provides. Each feature has it's own page on which all commands are explained. Many features only work on specific servers as they depend on RegEXes that vary from server to server. 
 <br/><br/>
 
-### Chat-Features
+## Chat-Features
 Chat-Features are features that the EdenClient provides, which mostly (or only) affect the chat.
 #### [AntiSpam](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AntiSpam)
 Antispam allows for smart compression of the ingame chat to allow for a smoother chat-experience when certain messages are being sent over and over again.
@@ -19,8 +19,7 @@ Rainbowifier provides a way to send rainbow-colored messages into the global cha
 #### [WordHighlighter](https://github.com/HahaOO7/EdenClient/wiki/Mod:-WordHighlighter)
 WordHighlighter allows you to specifically highlight certain words when they are used in a chat message. E.g.: If you choose your ingamename and a specific style with which to display all highlighted words, every instance in which your name is written in the chat will be highlighted according to the set style (even in your own messages).
 
-<br/><br/>
-### Active Gameplay-Features
+## Active Gameplay-Features
 Active Gameplay-Features are features that the EdenClient provides, which actively affect your gameplay-experience.
 
 #### [AntiStrip](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AntiStrip)
@@ -53,8 +52,7 @@ Nuker destroys all blocks in reach (above your feet) in minimal time.
 #### [SignCopy](https://github.com/HahaOO7/EdenClient/wiki/Mod:-SignCopy)
 SignCopy lets you copy signs and place them again without opening the dialogue/having to type each line again. This is especially useful when building pipe-storage-systems with craftbook.
 
-<br/><br/>
-### Other Features
+## Other Features
 Other Features are features that the EdenClient provides, which neither actively affect your gameplay most of the time nor are solely chat-focused.
 
 #### [AntiAfk](https://github.com/HahaOO7/EdenClient/wiki/Mod:-AntiAfk)
